@@ -290,6 +290,8 @@ a:hover .arrow{transform:translateX(3px)}
 .hours .closed dd{color:var(--muted)}
 .hrs{unicode-bidi:isolate}
 .num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+[dir="rtl"] .num{text-align:right}
+[dir="rtl"] .hero__facts dd.num{text-align:right}
 .det{display:grid;gap:18px;align-content:start}
 .det__row{display:grid;gap:3px}
 .det__k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -326,7 +328,12 @@ a:hover .arrow{transform:translateX(3px)}
 }
 
 /* ---------- small screens ---------- */
-@media (max-width:520px){
+@media (max-width:560px){
   .hd__in{block-size:60px}
+  .wm__sub{display:none}
+  .wm__name{font-size:1.2rem}
+  .lang{padding:6px 4px;font-size:.84rem}
+  .btn--sm{padding:9px 13px;font-size:.8rem}
+  .wm{min-inline-size:0}
   .hero__ph img{aspect-ratio:5/4}
 }
