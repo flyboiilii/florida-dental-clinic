@@ -235,10 +235,9 @@ a:hover .arrow{transform:translateX(3px)}
 
 /* ---------- photo band ---------- */
 .shots{display:grid;gap:clamp(16px,2.4vw,26px);margin-block-start:clamp(28px,4vw,44px)}
-@media (min-width:760px){.shots{grid-template-columns:1.35fr .65fr;align-items:start}}
-.shots img{border-radius:22px;inline-size:100%;object-fit:cover}
-.shots .s1 img{aspect-ratio:3/2}
-.shots .s2 img{aspect-ratio:3/2}
+.shots img{border-radius:22px;inline-size:100%;object-fit:cover;display:block}
+.shots .s2 img{aspect-ratio:16/10;object-position:50% 52%}
+@media (max-width:640px){.shots .s2 img{aspect-ratio:4/3}}
 
 /* ---------- night band ---------- */
 .night{margin-block-start:var(--gap);background:#0C1524;color:#DDE9E8;padding-block:clamp(48px,7vw,88px)}
