@@ -376,3 +376,8 @@ a:hover .arrow{transform:translateX(3px)}
 /* ---------- map embed ---------- */
 .map{margin:clamp(20px,2.6vw,28px) 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--paper-2)}
 .map iframe{display:block;inline-size:100%;block-size:clamp(240px,38vw,340px);border:0}
+
+/* ---------- 3D poster ---------- */
+.p3d__fig{margin:clamp(20px,2.6vw,28px) 0 0;display:grid;justify-items:start;gap:12px}
+.p3d__fig img{inline-size:min(100%,420px);block-size:auto;background:var(--paper-2);border:1px solid var(--line);border-radius:16px}
+.p3d__fig figcaption{font-size:.82rem;line-height:1.6;color:var(--muted);max-inline-size:52ch}
