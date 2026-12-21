@@ -381,3 +381,12 @@ a:hover .arrow{transform:translateX(3px)}
 .p3d__fig{margin:clamp(20px,2.6vw,28px) 0 0;display:grid;justify-items:start;gap:12px}
 .p3d__fig img{inline-size:min(100%,420px);block-size:auto;background:var(--paper-2);border:1px solid var(--line);border-radius:16px}
 .p3d__fig figcaption{font-size:.82rem;line-height:1.6;color:var(--muted);max-inline-size:52ch}
+
+/* ---------- before and after: one pair per row, the pair takes the width ---------- */
+#before-after .case-gallery,#before-after .case-strip,#before-after .case-hero,#before-after .stack__pairs{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,2.2vw,24px);margin-block-start:clamp(20px,2.6vw,28px)}
+#before-after .case-pair{inline-size:100%}
+#before-after .stack{grid-template-columns:minmax(0,1fr)}
+#before-after .stack__side{position:static}
+#before-after .sheet{gap:clamp(18px,2.4vw,26px)}
+#before-after .sheet__row{grid-template-columns:auto minmax(0,1fr);border-block-end:0}
+#before-after .sheet__t{grid-column:2;margin-block-start:8px}
